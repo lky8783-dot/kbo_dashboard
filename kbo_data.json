@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25T14:30:55",
-  "today": "2026-12-25",
+  "updated": "2026-12-26T00:01:03",
+  "today": "2026-12-26",
   "dates": {
-    "2026-12-25": {
-      "date": "2026-12-25",
+    "2026-12-26": {
+      "date": "2026-12-26",
       "games": [
         {
           "time": "",
@@ -66,6 +66,10 @@
           "broadcaster": ""
         }
       ]
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "games": []
     },
     "2026-12-24": {
       "date": "2026-12-24",
@@ -8440,7 +8444,7 @@
       "next_logo": "https://sports-phinf.pstatic.net/team/kbo/default/HT.png?type=f92_88"
     }
   ],
-  "standings_updated": "2026-12-25",
+  "standings_updated": "2026-12-26",
   "last10_records": {
     "headers": [
       "팀",
@@ -11865,5 +11869,5 @@
       ]
     ]
   },
-  "records_updated": "2026-12-25"
+  "records_updated": "2026-12-26"
 }
